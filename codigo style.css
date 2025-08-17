@@ -1,0 +1,109 @@
+/* Comentario: Estilos combinados con nesting y animaciones */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px;
+    line-height: 1.6;
+    background: linear-gradient(135deg, #46e7d1, #db61f0);
+  
+    /* Nesting example */
+    section {
+      margin: 20px;
+      padding: 20px;
+      border-radius: 8px;
+      /* Animación de aparición */
+      animation: fadeIn 1s ease-in-out;
+  
+      /* Ejemplo de anidación para h3 dentro de section */
+      h3 {
+        color: #444;
+        font-size: 1.2em;
+        margin-bottom: 10px;
+      }
+    }
+  
+    /* Ejemplo de clase anidada en body para destacarlo */
+    &.highlight {
+      background-color: #ffe4b5;
+    }
+  }
+  
+  /* Animaciones claveframes */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Encabezado principal con efecto hover */
+  h1 {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+    color: #333;
+    transition: color 0.3s ease;
+  }
+  
+  h1:hover {
+    color: #f39c12; /* Cambio de color con transición */
+  }
+
+/* Estilo para las secciones */
+.section-turquoise {
+    margin: 20px;
+    padding: 20px;
+    background-color: #b2fff5;
+    border: 1px solid #7dc5bb;
+    border-radius: 5px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-morado {
+    margin: 20px;
+    padding: 20px;
+    background-color: #d2b2ff;
+    border: 1px solid #a684d5;
+    border-radius: 5px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Colores específicos para cada sección */
+.section-rosado {
+    margin: 20px;
+    padding: 20px;
+    background-color: #ffb2fa;
+    border: 1px solid #f765d5;
+    border-radius: 5px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-naranja {
+    margin: 20px;
+    padding: 20px;
+    background-color: #f4a65d;
+    border: 1px solid #ea7b13;
+    border-radius: 5px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-amarillo {
+    margin: 20px;
+    padding: 20px;
+    background-color: #fef178;
+    border: 1px solid #dde333;
+    border-radius: 5px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
